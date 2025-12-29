@@ -1,6 +1,14 @@
 # 💫 About Me:
-Hi, I’m Ahmad Raza 👋, a web developer focused on building clean, scalable, and reliable applications 💻✨ across both frontend and backend.<br><br>I’m especially interested in automation and AI-assisted development 🤖⚡, using modern tools to improve code quality, maintainability, and productivity.<br><br>I enjoy breaking down complex problems 🧩, designing reusable solutions 🔧, and building systems that are easy to understand and maintain 📦.
+Hi Ahmad! 👋 It's great to meet you!
+Your focus on clean, scalable code and automation really resonates - those are the foundations of sustainable software development. The intersection of AI-assisted development and traditional software engineering principles is such an exciting space right now, especially for someone with your full-stack perspective.
+I'd be happy to help with anything you're working on - whether that's:
 
+Architectural decisions or design patterns
+Frontend or backend implementation challenges
+Automation workflows and tooling
+Code quality and maintainability improvements
+AI integration into your development process
+Or just bouncing around ideas for breaking down complex problems
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/nAjS3yEu) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:warmodog@gmail.com) 
